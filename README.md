@@ -1,73 +1,88 @@
-# Análisis de datos con Python
+Análisis del movimiento de un carrito mediante Python
 
-## 1. Descripción del proyecto
+1. Descripción del proyecto
 
-Este proyecto consiste en el procesamiento y análisis de datos mediante Python, utilizando información almacenada en archivos CSV.
+Este proyecto realiza el análisis matemático y computacional del movimiento de un carrito a partir de datos experimentales almacenados en un archivo CSV.
 
-El objetivo es aplicar herramientas de análisis matemático y computacional para estudiar el comportamiento de los datos mediante regresión polinomial, cálculo del coeficiente de determinación (R²) y derivadas.
+Mediante Python se procesa la información de tiempo y posición para construir un modelo de regresión polinomial de segundo grado. A partir de este modelo se calculan la velocidad, la aceleración y el coeficiente de determinación (R²).
 
-## 2. Objetivos
+2. Objetivos
 
-- Leer y procesar archivos CSV.
-- Realizar ajustes mediante regresión polinomial.
-- Calcular el coeficiente de determinación R².
-- Obtener derivadas de funciones polinomiales.
-- Interpretar los resultados del análisis.
+* Procesar datos experimentales de posición y tiempo.
+* Aplicar regresión polinomial de segundo grado.
+* Evaluar el ajuste mediante el coeficiente R².
+* Obtener las funciones de velocidad y aceleración mediante derivadas.
+* Representar gráficamente el comportamiento del movimiento.
+* Interpretar los resultados desde el punto de vista físico.
 
-## 3. Tecnologías utilizadas
+3. Tecnologías utilizadas
 
-- Python 3
-- Pandas
-- NumPy
-- Matplotlib
-- SciPy
+* Python 3
+* NumPy: cálculos numéricos y ajuste polinomial.
+* Pandas: lectura y procesamiento de datos CSV.
+* Matplotlib: generación de gráficas.
 
-## 4. Requisitos
+4. Estructura del repositorio
 
-Para ejecutar el proyecto se necesita:
+* archivo4.py: código principal del análisis.
+* carrito4 (1).csv: datos experimentales de tiempo y posición.
+* README.md: documentación del proyecto.
+* requirements.txt: dependencias necesarias.
 
-- Tener Python 3 instalado.
-- Contar con las bibliotecas necesarias.
+5. Requisitos e instalación
 
-Instalar dependencias mediante:
+Se requiere Python 3 instalado.
 
-```bash
-pip install pandas numpy matplotlib scipy
-```
+Instalar las bibliotecas mediante:
 
-## 5. Ejecución
+pip install -r requirements.txt
 
-1. Descargar o clonar este repositorio.
-2. Colocar el archivo CSV necesario en la carpeta del proyecto.
+6. Cómo ejecutar el programa
+
+1. Descargar o clonar el repositorio.
+2. Mantener el archivo Python y el CSV en la misma carpeta.
 3. Instalar las dependencias.
-4. Ejecutar el programa desde la terminal:
+4. Ejecutar el siguiente comando:
 
-```bash
-python main.py
-```
+python archivo4.py
 
-## 6. Resultados esperados
+El programa procesa los datos y genera tres gráficas: posición contra tiempo, velocidad contra tiempo y aceleración contra tiempo.
 
-El programa permite analizar los datos, obtener un ajuste polinomial, calcular R² y estudiar las derivadas para interpretar el comportamiento matemático de la información.
+7. Modelo matemático
 
-## 7. Bitácora de uso de inteligencia artificial
+Se utiliza un polinomio de segundo grado:
 
-La inteligencia artificial se utilizó como herramienta de apoyo durante el desarrollo del proyecto.
+x(t) = At² + Bt + C
 
-### Decisión 1: Lectura de datos
-Se utilizó IA como apoyo para estructurar la lectura y el procesamiento de archivos CSV. Se revisó la implementación para adaptarla al archivo utilizado.
+A partir de este modelo se obtienen:
 
-### Decisión 2: Regresión polinomial
-Se solicitó apoyo para implementar el ajuste polinomial. Se conservaron los cálculos necesarios para representar el comportamiento de los datos.
+* Velocidad: v(t) = 2At + B
+* Aceleración: a(t) = 2A
 
-### Decisión 3: Coeficiente R²
-Se incorporó el cálculo del coeficiente de determinación para evaluar qué tan bien se ajusta el modelo a los datos.
+El coeficiente R² permite evaluar la calidad del ajuste polinomial.
 
-### Decisión 4: Cálculo de derivadas
-Se utilizó IA como apoyo para calcular e interpretar derivadas del modelo polinomial. Se comprobó el funcionamiento del código durante las pruebas.
+8. Bitácora de uso de inteligencia artificial
 
-## 8. Desarrollo y aprendizaje
+La inteligencia artificial se utilizó como herramienta de apoyo durante el desarrollo y revisión del proyecto.
 
-Este proyecto permitió reforzar conocimientos de programación en Python, análisis de datos, regresión matemática y uso crítico de herramientas de inteligencia artificial.
+Decisión 1. Procesamiento de datos
 
-La IA se utilizó como apoyo y las decisiones finales sobre el código y sus resultados fueron revisadas durante el desarrollo.
+Se utilizó IA como apoyo para organizar la lectura del archivo CSV y el ordenamiento de los datos por tiempo. Se mantuvo la estructura de procesamiento utilizada en el programa.
+
+Decisión 2. Regresión polinomial
+
+Se revisó la implementación del ajuste de segundo grado para representar matemáticamente la posición del carrito.
+
+Decisión 3. Cálculo de derivadas
+
+Se utilizó apoyo de IA para comprender y revisar la obtención de las funciones de velocidad y aceleración a partir del polinomio.
+
+Decisión 4. Representación gráfica
+
+Se revisó la organización de las gráficas para presentar los datos experimentales y los resultados del modelo de manera clara.
+
+Las sugerencias de IA se consideran herramientas de apoyo y deben contrastarse con el funcionamiento del código y los fundamentos matemáticos.
+
+9. Aprendizajes
+
+Este proyecto permitió aplicar conocimientos de programación, análisis de datos, regresión matemática, derivadas y cinemática, relacionando herramientas computacionales con problemas de Ingeniería Mecatrónica.
